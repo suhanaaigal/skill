@@ -552,3 +552,45 @@ ModuleNotFoundError: No module named 'airflow.providers.standard'
 [2026-03-07T16:19:02.494+0000] {logging_mixin.py:188} INFO - [2026-03-07T16:19:02.493+0000] {dag.py:3096} INFO - Sync 1 DAGs
 [2026-03-07T16:19:02.738+0000] {logging_mixin.py:188} INFO - [2026-03-07T16:19:02.738+0000] {dag.py:3954} INFO - Setting next_dagrun for spotify_playlist_pipeline to 2026-03-07 00:00:00+00:00, run_after=2026-03-08 00:00:00+00:00
 [2026-03-07T16:19:02.770+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/spotify_pipeline.py took 0.918 seconds
+[2026-03-07T16:19:33.080+0000] {processor.py:161} INFO - Started process (PID=701) to work on /opt/airflow/dags/spotify_pipeline.py
+[2026-03-07T16:19:33.082+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/spotify_pipeline.py for tasks to queue
+[2026-03-07T16:19:33.086+0000] {logging_mixin.py:188} INFO - [2026-03-07T16:19:33.085+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/spotify_pipeline.py
+[2026-03-07T16:19:33.734+0000] {processor.py:840} INFO - DAG(s) 'spotify_playlist_pipeline' retrieved from /opt/airflow/dags/spotify_pipeline.py
+[2026-03-07T16:19:33.779+0000] {logging_mixin.py:188} INFO - [2026-03-07T16:19:33.778+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-07T16:19:33.819+0000] {logging_mixin.py:188} INFO - [2026-03-07T16:19:33.818+0000] {dag.py:3954} INFO - Setting next_dagrun for spotify_playlist_pipeline to 2026-03-07 00:00:00+00:00, run_after=2026-03-08 00:00:00+00:00
+[2026-03-07T16:19:33.852+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/spotify_pipeline.py took 0.783 seconds
+[2026-03-07T16:20:04.825+0000] {processor.py:161} INFO - Started process (PID=707) to work on /opt/airflow/dags/spotify_pipeline.py
+[2026-03-07T16:20:04.827+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/spotify_pipeline.py for tasks to queue
+[2026-03-07T16:20:04.829+0000] {logging_mixin.py:188} INFO - [2026-03-07T16:20:04.829+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/spotify_pipeline.py
+[2026-03-07T16:20:05.475+0000] {processor.py:840} INFO - DAG(s) 'spotify_playlist_pipeline' retrieved from /opt/airflow/dags/spotify_pipeline.py
+[2026-03-07T16:20:05.518+0000] {logging_mixin.py:188} INFO - [2026-03-07T16:20:05.516+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-07T16:20:05.553+0000] {logging_mixin.py:188} INFO - [2026-03-07T16:20:05.552+0000] {dag.py:3954} INFO - Setting next_dagrun for spotify_playlist_pipeline to 2026-03-07 00:00:00+00:00, run_after=2026-03-08 00:00:00+00:00
+[2026-03-07T16:20:05.585+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/spotify_pipeline.py took 0.769 seconds
+[2026-03-07T16:20:35.704+0000] {processor.py:161} INFO - Started process (PID=713) to work on /opt/airflow/dags/spotify_pipeline.py
+[2026-03-07T16:20:35.706+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/spotify_pipeline.py for tasks to queue
+[2026-03-07T16:20:35.711+0000] {logging_mixin.py:188} INFO - [2026-03-07T16:20:35.710+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/spotify_pipeline.py
+[2026-03-07T16:20:36.320+0000] {processor.py:840} INFO - DAG(s) 'spotify_playlist_pipeline' retrieved from /opt/airflow/dags/spotify_pipeline.py
+[2026-03-07T16:20:36.364+0000] {logging_mixin.py:188} INFO - [2026-03-07T16:20:36.363+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-07T16:20:36.404+0000] {logging_mixin.py:188} INFO - [2026-03-07T16:20:36.403+0000] {dag.py:3954} INFO - Setting next_dagrun for spotify_playlist_pipeline to 2026-03-07 00:00:00+00:00, run_after=2026-03-08 00:00:00+00:00
+[2026-03-07T16:20:36.496+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/spotify_pipeline.py took 0.807 seconds
+[2026-03-07T16:21:06.828+0000] {processor.py:161} INFO - Started process (PID=719) to work on /opt/airflow/dags/spotify_pipeline.py
+[2026-03-07T16:21:06.829+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/spotify_pipeline.py for tasks to queue
+[2026-03-07T16:21:06.833+0000] {logging_mixin.py:188} INFO - [2026-03-07T16:21:06.832+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/spotify_pipeline.py
+[2026-03-07T16:21:07.403+0000] {processor.py:840} INFO - DAG(s) 'spotify_playlist_pipeline' retrieved from /opt/airflow/dags/spotify_pipeline.py
+[2026-03-07T16:21:07.454+0000] {logging_mixin.py:188} INFO - [2026-03-07T16:21:07.453+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-07T16:21:07.490+0000] {logging_mixin.py:188} INFO - [2026-03-07T16:21:07.490+0000] {dag.py:3954} INFO - Setting next_dagrun for spotify_playlist_pipeline to 2026-03-07 00:00:00+00:00, run_after=2026-03-08 00:00:00+00:00
+[2026-03-07T16:21:07.536+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/spotify_pipeline.py took 0.720 seconds
+[2026-03-07T16:21:38.553+0000] {processor.py:161} INFO - Started process (PID=725) to work on /opt/airflow/dags/spotify_pipeline.py
+[2026-03-07T16:21:38.555+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/spotify_pipeline.py for tasks to queue
+[2026-03-07T16:21:38.558+0000] {logging_mixin.py:188} INFO - [2026-03-07T16:21:38.557+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/spotify_pipeline.py
+[2026-03-07T16:21:39.166+0000] {processor.py:840} INFO - DAG(s) 'spotify_playlist_pipeline' retrieved from /opt/airflow/dags/spotify_pipeline.py
+[2026-03-07T16:21:39.210+0000] {logging_mixin.py:188} INFO - [2026-03-07T16:21:39.209+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-07T16:21:39.252+0000] {logging_mixin.py:188} INFO - [2026-03-07T16:21:39.252+0000] {dag.py:3954} INFO - Setting next_dagrun for spotify_playlist_pipeline to 2026-03-07 00:00:00+00:00, run_after=2026-03-08 00:00:00+00:00
+[2026-03-07T16:21:39.490+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/spotify_pipeline.py took 0.948 seconds
+[2026-03-07T16:22:09.625+0000] {processor.py:161} INFO - Started process (PID=731) to work on /opt/airflow/dags/spotify_pipeline.py
+[2026-03-07T16:22:09.627+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/spotify_pipeline.py for tasks to queue
+[2026-03-07T16:22:09.629+0000] {logging_mixin.py:188} INFO - [2026-03-07T16:22:09.629+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/spotify_pipeline.py
+[2026-03-07T16:22:10.227+0000] {processor.py:840} INFO - DAG(s) 'spotify_playlist_pipeline' retrieved from /opt/airflow/dags/spotify_pipeline.py
+[2026-03-07T16:22:10.271+0000] {logging_mixin.py:188} INFO - [2026-03-07T16:22:10.270+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-03-07T16:22:10.542+0000] {logging_mixin.py:188} INFO - [2026-03-07T16:22:10.542+0000] {dag.py:3954} INFO - Setting next_dagrun for spotify_playlist_pipeline to 2026-03-07 00:00:00+00:00, run_after=2026-03-08 00:00:00+00:00
+[2026-03-07T16:22:10.573+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/spotify_pipeline.py took 0.958 seconds
